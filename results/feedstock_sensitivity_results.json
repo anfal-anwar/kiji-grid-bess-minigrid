@@ -1,0 +1,40 @@
+[
+ {
+  "case": "normal",
+  "unmet_year": 0.0,
+  "diesel_l": 4805.437715998909,
+  "residue_t": 237.81088471433895,
+  "extra_fuel_cost_eur": 0.0
+ },
+ {
+  "case": "bad harvest: biogas limited to 15 kW all year",
+  "unmet_year": 0.0057340202006608,
+  "diesel_l": 12917.167515508276,
+  "residue_t": 172.20870314135203,
+  "extra_fuel_cost_eur": 3018.706437891481
+ },
+ {
+  "case": "store fire: no biogas for 1 month",
+  "unmet_year": 0.006900355225095411,
+  "diesel_l": 6976.1484060127295,
+  "residue_t": 217.82365721332363,
+  "unmet_during_outage": 0.08603800701634752,
+  "extra_fuel_cost_eur": 588.9312839238232
+ },
+ {
+  "case": "store fire: no biogas for 3 months",
+  "unmet_year": 0.020312361355793895,
+  "diesel_l": 11234.475232702935,
+  "residue_t": 178.3064846381901,
+  "unmet_during_outage": 0.08119683329373122,
+  "extra_fuel_cost_eur": 1716.5452615210324
+ },
+ {
+  "case": "total failure: no biogas all year",
+  "unmet_year": 0.07854681008104879,
+  "diesel_l": 30609.461134671987,
+  "residue_t": 0.0,
+  "unmet_during_outage": 0.07854681008104902,
+  "extra_fuel_cost_eur": 6981.4461362498805
+ }
+]

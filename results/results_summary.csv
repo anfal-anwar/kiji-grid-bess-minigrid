@@ -1,0 +1,4 @@
+Case,Demand MWh/yr,Peak kW,Solar used MWh,Solar curtailed MWh,Biogas MWh,Diesel MWh,Diesel litres/yr,Residue t/yr,"Not met, worst year %",Renewable share %,20-year plant cost EUR,Plant cost per kWh EUR,"Diesel litres, simple rules"
+Base demand,205.81,53.45,90.42,17.07,114.62,1.91,565.8,263.49,0.0,99.07,554401.95,0.26,2851.67
+Improved demand,214.06,53.95,94.1,13.38,118.59,2.48,733.67,272.62,0.0,98.84,564899.21,0.26,3044.14
+Improved + 10 %,235.46,59.34,98.67,8.82,129.93,7.93,2347.6,298.7,0.0,96.63,609004.65,0.25,4771.9
