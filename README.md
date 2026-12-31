@@ -62,7 +62,7 @@ kiji-grid-bess-minigrid/
 
 ## Attribution & Notes
 
-- Developed as a 5-student course project (**Group 3 Alpha**) at **Politecnico di Milano** (*Engineering and Cooperation for Development*, UNESCO Chair).
+- Developed as a student course project  at **Politecnico di Milano** (*Engineering and Cooperation for Development*, UNESCO Chair).
 - Sizing performed using the open-source [**MicroGridsPy**](https://github.com/SESAM-Polimi/MicroGridsPy) framework (Politecnico di Milano / SESAM). Upstream framework code is not duplicated in this repository.
 - Internal course templates, drafts, and private working notes are excluded.
 
